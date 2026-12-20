@@ -1,0 +1,35 @@
+name: PracticeCore
+version: 1.0.0
+main: com.practice.PracticePlugin
+api-version: '1.21'
+description: Practice server core - duels, queues, kit editor, elo
+commands:
+  duel:
+    description: Challenge a player to a duel
+    usage: /duel <player> <kit>  |  /duel accept <player>
+  queue:
+    description: Open the queue menu
+    usage: /queue [ranked]
+  leave:
+    description: Leave queue or forfeit your match
+  kiteditor:
+    description: Edit your kit hotbar layout
+    aliases: [kit, editkit]
+  stats:
+    description: Show Elo and wins/losses
+    usage: /stats [player]
+  leaderboard:
+    description: Top Elo per kit
+    aliases: [lb]
+    usage: /leaderboard <kit>
+  arena:
+    description: Manage arenas (admin)
+    usage: /arena create|set|delete|list
+  setlobby:
+    description: Set the lobby spawn (admin)
+  lobby:
+    description: Go back to the lobby
+    aliases: [spawn, hub]
+permissions:
+  practice.admin:
+    default: op

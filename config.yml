@@ -1,0 +1,3 @@
+# Seconds of countdown before a duel starts
+countdown: 5
+# lobby: is written automatically by /setlobby
